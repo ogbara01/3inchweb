@@ -1,0 +1,175 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-image: url(background-image.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100%;
+    font-family: "Montserrat", sans-serif;
+}
+
+header .heading{
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: auto;
+    align-items: center;
+    padding-top: 15px;
+}
+
+
+
+header .logo img{
+    width: 30px;
+    height: 30px;
+}
+
+
+header .logo{
+    display: flex;
+    align-items: center;
+}
+
+
+header .logo h5{
+    margin: 0;
+    color: black;
+    font-size: 15px;
+}
+
+
+header .heading .nav a{
+    text-decoration: none;
+    color:rgb(5, 2, 53);
+    margin-right: 20px;
+    font-size: 17px;
+}
+
+.btn-1{
+    background-color: transparent;
+    border: none;
+    margin-right: 10px;
+}
+.btn-2{
+    background: linear-gradient(to bottom right, rgb(250, 212, 44), blue);
+    border: none;
+    padding: 7px 14px;
+    color:black;
+    font-size:12px ;
+    border-radius: 5px;
+}
+main .hero-section{
+    padding-top: 3%;
+    padding-bottom: 4%;
+}
+
+p{
+    width: 96%;
+    font-size: 15px;
+}
+
+.hero-content{
+    width: 100%;
+}
+
+main .hero-container{
+    display: flex;
+    padding: 90px 0px 70px 0px;
+    width: 80%;
+    margin: 0px auto;
+}
+
+main .hero-container .empty-container{
+    width: 40%;
+
+}
+main .hero-container .hero-content{
+    width: 60%;
+}
+
+#gradient1{
+    background: -webkit-linear-gradient(rgb(240, 191, 191), white);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+h2{
+    margin: 0;
+    font-size: 50px;
+    line-height:60px ;
+    font-weight: 800;
+}
+.hero-container #gradient2{
+    background: -webkit-linear-gradient(yellow, blue);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+main .hero-container .hero-buttons #btn-1{
+    background: linear-gradient(to bottom right, rgb(250, 212, 44), blue);
+    border: none;
+    padding: 7px 14px;
+    color: black;
+    font-size:12px ;
+    border-radius: 5px;
+    text-decoration: none;
+    margin: 0px 10px 0px 0px;
+}
+main .hero-container .hero-buttons #btn2{
+    background: transparent;
+    border: 1px solid black;
+    padding: 7px 14px;
+    color: black;
+    font-size:12px ;
+    border-radius: 5px;
+    text-decoration: none;
+    margin: 0px 0px 0px 10px;
+}
+.hero-container .hero-buttons svg #btn2{
+    display: flex;
+    align-items: center;
+}
+
+
+
+main .lower-hero-content{
+    /* display: flex;
+    justify-content:space-evenly ;
+    width: 80%;
+    margin: 0px auto;
+    border: none;
+    border: 1px solid white;
+    border-radius: 10px 10px 0px 0px;
+    padding: 20px 0px;
+    background: linear-gradient(to bottom right, rgb(250, 212, 44), blue); */
+}
+main .lower-hero-content{
+    /* text-align: center; */
+    align-items: center;
+    display: flex;
+    justify-content:space-evenly ;
+    width: 80%;
+    margin: 0px auto;
+    border: none;
+    border: 1px solid white;
+    border-radius:10px;
+    background: linear-gradient(to bottom right,rgb(37, 8, 105), rgb(240, 236, 1));
+    border-bottom: none;
+    color:white ;
+    padding: 20px 0px;
+}
+ 
+
+.lower-hero-content h4{
+    font-size: 30px;
+    padding-bottom: 20px;
+    margin: 0px;
+}
+
+.lower-hero-content p{
+    font-size: 15px;
+    width: 100%;
+    margin: 0px;
+    padding: 0px;
+    text-align: center;
+}
